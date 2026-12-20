@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 5 - HTML Forms</title>
+</head>
+
+<body>
+
+    <h1>HTML Forms - Lesson 5</h1>
+
+    <form method="get">
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name"
+               placeholder="Enter your name" autofocus>
+
+        <br><br>
+        <!-- وظيفة الدرس 5 -->
+
+        <!-- Gender -->
+        <label for="male">Male:</label>
+        <input type="radio" name="gender" id="male" value="male">
+
+        <label for="female">Female:</label>
+        <input type="radio" name="gender" id="female" value="female">
+
+        <hr>,-
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"
+               placeholder="Enter your email">
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password">
+
+        <br><br>
+
+        <!-- Number -->
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" min="1" max="120">
+
+        <br><br>
+
+        <!-- Color -->
+        <label for="color">Favorite Color:</label>
+        <input type="color" name="color" id="color">
+
+        <hr>
+
+        <!-- Date -->
+        <label for="date">Date:</label>
+        <input type="date" name="date" id="date">
+
+        <br><br>
+
+        <!-- Date and Time -->
+        <label for="datetime">Date and Time:</label>
+        <input type="datetime-local" name="datetime" id="datetime">
+
+        <br><br>
+
+        <!-- File -->
+        <label for="file">Choose a File:</label>
+        <input type="file" name="file" id="file">
+
+        <hr>
+
+        <!-- Image -->
+        <img src="https://avatars.githubusercontent.com/u/110938732?v=4"
+             width="200" height="200" alt="Profile Picture">
+
+        <hr>
+
+        <!-- Range -->
+        <label for="range">Level:</label>
+        <input type="range" name="range" id="range" min="0" max="100">
+
+        <hr>
+
+        <!-- Search -->
+        <label for="search">Search:</label>
+        <input type="search" name="search" id="search"
+               placeholder="Search for anything">
+
+        <hr>
+
+        <!-- Checkbox -->
+        <input type="checkbox" name="agreement" id="agreement" required>
+        <label for="agreement">I agree to the terms</label>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit" formmethod="post">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
