@@ -10,13 +10,21 @@
 <body>
     <a href="test_form.html">اضغط هنا</a>
     <hr>
-    <!--صفحة تسجيل الدخول مع كلمات السر-->
-    <label for="input_id">name:</label>
+    
+    <form onsubmit="return false;">
+         <!--صفحة تسجيل الدخول مع كلمات السر-->
+         <fieldset>
+            <legend>المعلومات الشخصية</legend>
+<label for=""> المعلومات الشخصية</label>
+             <label for="input_id">name:</label>
     <input type="" name="" id="input_id" autofocus="">
     <label for="chec_id">mann:</label>
     <input type="checkbox" name="" id="chec_id">
     <label for="email_id">email:</label>
     <input type="email" name="" id="email_id">
+
+         </fieldset>
+   
     <hr>
     <input type="password" name="" id="">
     <input type="number" name="" id="">
@@ -31,5 +39,21 @@
     <hr>
     <input type="range" name="" id="">
     <input type="search" name="" id="" placeholder="search abut any thing you want">
+    <hr>
+    <label for=""> اختيار البلد :</label>
+    <select name="" id="">
+        <optgroup label="Aarbic">
+            <option value="SU"> Sudan</option>
+            <option value="IR">Iraq</option>
+            <option value="SY"> Syrein</option>
+        </optgroup>
+        <optgroup label="non-Arabic">
+            <option value="DE">Deutschland</option>
+        <option value="TU">Turki</option>
+        </optgroup>
+    </select>
+
+    <textarea rows="10" cols="50" placeholder=""></textarea>
+    </form>
 </body>
 </html>
