@@ -1,59 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تسجيل دخول
-
-    </title>
+    <title>Lesson 5 - HTML Forms</title>
 </head>
+
 <body>
-    <a href="test_form.html">اضغط هنا</a>
-    <hr>
-    
-    <form onsubmit="return false;">
-         <!--صفحة تسجيل الدخول مع كلمات السر-->
-         <fieldset>
-            <legend>المعلومات الشخصية</legend>
-<label for=""> المعلومات الشخصية</label>
-             <label for="input_id">name:</label>
-    <input type="" name="" id="input_id" autofocus="">
-    <label for="chec_id">mann:</label>
-    <input type="checkbox" name="" id="chec_id">
-    <label for="email_id">email:</label>
-    <input type="email" name="" id="email_id">
 
-         </fieldset>
-   
-    <hr>
-    <input type="password" name="" id="">
-    <input type="number" name="" id="">
-    <input type="color" name="" id="">
-    <hr>
-    <input type="date" name="" id="">
-    <input type="datetime" name="" id="">
-    <hr>
-    <input type="datetime-local" name="" id="">
-    <input type="file" name="" id="">
-    <input type="image" width="200px" height="200" src="https://scontent-fra9-1.xx.fbcdn.net/v/t39.30808-1/464867561_8300856550037207_2773907853847730560_n.jpg?stp=dst-jpg_tt6&cstp=mx720x720&ctp=s200x200&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1d2534&_nc_ohc=ZJaaBa83QZkQ7kNvwFmnO5O&_nc_oc=Adq3KtWoO_SBa6qpAB-QWnm6YaDakhPz9WpmDBvDvfN4Tn5Ymmey9-1-Sj8jgorzs_dfP9nACfG55f7O9zzIXgMF&_nc_zt=24&_nc_ht=scontent-fra9-1.xx&_nc_gid=9jFxPo-KN10MTpLUBW4v0g&_nc_ss=7b3a8&oh=00_AQUfTylpY5_L88zzyCNp8ZlCOvZwqHz8TwB8HhmaNeQpBg&oe=6B2E4549" alt="ALfajr Uniform"><hr>
-    <hr>
-    <input type="range" name="" id="">
-    <input type="search" name="" id="" placeholder="search abut any thing you want">
-    <hr>
-    <label for=""> اختيار البلد :</label>
-    <select name="" id="">
-        <optgroup label="Aarbic">
-            <option value="SU"> Sudan</option>
-            <option value="IR">Iraq</option>
-            <option value="SY"> Syrein</option>
-        </optgroup>
-        <optgroup label="non-Arabic">
-            <option value="DE">Deutschland</option>
-        <option value="TU">Turki</option>
-        </optgroup>
-    </select>
+    <h1>HTML Forms - Lesson 5</h1>
 
-    <textarea rows="10" cols="50" placeholder=""></textarea>
+    <form method="get">
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name"
+               placeholder="Enter your name" autofocus>
+
+        <br><br>
+        <!-- وظيفة الدرس 5 -->
+
+        <!-- Gender -->
+        <label for="male">Male:</label>
+        <input type="radio" name="gender" id="male" value="male">
+
+        <label for="female">Female:</label>
+        <input type="radio" name="gender" id="female" value="female">
+
+        <hr>,-
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"
+               placeholder="Enter your email">
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password">
+
+        <br><br>
+
+        <!-- Number -->
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" min="1" max="120">
+
+        <br><br>
+
+        <!-- Color -->
+        <label for="color">Favorite Color:</label>
+        <input type="color" name="color" id="color">
+
+        <hr>
+
+        <!-- Date -->
+        <label for="date">Date:</label>
+        <input type="date" name="date" id="date">
+
+        <br><br>
+
+        <!-- Date and Time -->
+        <label for="datetime">Date and Time:</label>
+        <input type="datetime-local" name="datetime" id="datetime">
+
+        <br><br>
+
+        <!-- File -->
+        <label for="file">Choose a File:</label>
+        <input type="file" name="file" id="file">
+
+        <hr>
+
+        <!-- Image -->
+        <img src="https://avatars.githubusercontent.com/u/110938732?v=4"
+             width="200" height="200" alt="Profile Picture">
+
+        <hr>
+
+        <!-- Range -->
+        <label for="range">Level:</label>
+        <input type="range" name="range" id="range" min="0" max="100">
+
+        <hr>
+
+        <!-- Search -->
+        <label for="search">Search:</label>
+        <input type="search" name="search" id="search"
+               placeholder="Search for anything">
+
+        <hr>
+
+        <!-- Checkbox -->
+        <input type="checkbox" name="agreement" id="agreement" required>
+        <label for="agreement">I agree to the terms</label>
+
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit" formmethod="post">
+        <input type="reset" value="Reset">
+
     </form>
+
 </body>
+
 </html>
